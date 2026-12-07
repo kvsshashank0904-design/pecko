@@ -1,0 +1,13 @@
+{
+  "id": "shashankkvs7/jarvis-train",
+  "title": "jarvis-train",
+  "code_file": "jarvis_train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["shashankkvs7/jarvis-data"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

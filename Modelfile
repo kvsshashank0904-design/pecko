@@ -1,0 +1,10 @@
+# Ollama recipe for the local JARVIS model.
+# Build it with:  ollama create jarvis -f Modelfile
+# After Kaggle training, change FROM to the trained .gguf file (e.g. FROM ./jarvis.gguf) and build again.
+# qwen3:4b-instruct answers directly (no long hidden thinking), so it is much faster on a CPU.
+FROM qwen3:4b-instruct
+
+# How much conversation JARVIS can see at once. Higher = remembers more of the chat, but uses more RAM.
+PARAMETER num_ctx 8192
+PARAMETER temperature 0.6
+PARAMETER top_p 0.95

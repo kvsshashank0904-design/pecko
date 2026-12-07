@@ -1,0 +1,15 @@
+openai
+httpx
+# voice mode
+numpy
+sounddevice
+edge-tts
+pyttsx3
+onnx-asr
+onnxruntime
+av
+# "Hey JARVIS" wake word (install with --no-deps; see README)
+tqdm
+requests
+# training on Kaggle
+kaggle

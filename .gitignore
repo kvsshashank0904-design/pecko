@@ -1,0 +1,25 @@
+# secrets and settings
+.env
+*.token
+access_token
+KGAT_*
+
+# Python
+.venv/
+__pycache__/
+
+# personal data (never upload)
+memory.json
+data/personal/
+data/incoming_zip/
+# generated training data contains your "about me" text and laptop details
+data/generated.jsonl
+data/tool_examples.jsonl
+kaggle/dataset/
+kaggle/jarvis-data.zip
+kaggle/run_logs/
+*.log
+
+# big model files
+*.gguf
+Modelfile.trained

@@ -1,0 +1,135 @@
+# Prompts for make_tool_data.py. Lines under "# --- no tools" should be answered WITHOUT any tool.
+# --- files
+What files are in this folder?
+List the folders on my Desktop.
+Show me what's inside the data folder.
+Find all Python files in this project.
+Find every .md file here and tell me what each one is for.
+Which files in this folder mention "ollama"?
+Read README.md and give me a 3-line summary.
+Open jarvis.py and tell me what the run_turn function does.
+How many lines is tools.py?
+Read the Modelfile and explain each line simply.
+Is there a .env file here? What settings does it have (don't show secrets)?
+Find any file in this project that uses httpx.
+What's the biggest file in this folder?
+Look at data/persona.txt and tell me JARVIS's personality in one line.
+Read data/tool_prompts.txt and tell me how many sections it has.
+Which Python files import json?
+Check if there's a requirements.txt and list the packages.
+Find files with "train" in the name.
+What does install_trained.py do? Read it and explain like I'm new.
+Find all jsonl files in the data folder.
+Create a file notes/todo.txt with three tasks: study DSA, finish JARVIS voice, revise maths.
+Write a hello world Python script called hello.py in this folder.
+Make a file ideas.md with 5 startup ideas for students.
+Create a .gitignore for a Python project here.
+Add a line "Exam on Monday" to notes/todo.txt.
+In hello.py, change the message to "Hello from JARVIS".
+Write a small Python script that prints the date, save it as today.py.
+Save a markdown checklist for my hackathon prep as hackathon.md.
+# --- commands
+What time is it?
+What's today's date and day?
+Which Python version do I have?
+How much free space is on my C drive?
+What's my computer's name?
+Show me the top 5 processes using the most memory.
+Is git installed? What version?
+Which pip packages are installed in this venv?
+How long has my laptop been on?
+What's my Windows version?
+How much RAM does this laptop have?
+Is Ollama running? Which models do I have?
+Show my IP configuration briefly.
+How many files are in this folder, counting subfolders?
+What's the battery status?
+Run hello.py for me.
+Check if the internet is working.
+# --- web
+Search the web for the latest Python version.
+What's the latest news about AI agents? Search for it.
+Look up how to install CUDA on Windows.
+Search for good free resources to learn DSA in C++.
+Find the official FastAPI tutorial link.
+What is the weather in Dharwad today?
+Search for upcoming hackathons in India for students.
+Find out what LoRA fine-tuning is and summarize it.
+Who won the last Cricket World Cup? Look it up.
+Search for the Ollama documentation on Modelfiles.
+Look up the difference between RAG and fine-tuning.
+Find the price of an RTX 4060 laptop in India.
+Search for Qwen3 4B benchmarks.
+What are the best VS Code extensions for Python? Search the web.
+Fetch https://example.com and tell me what it says.
+Get the text from https://www.python.org and tell me the top headline.
+Search for how to use faster-whisper in Python and summarize the steps.
+Find a good YouTube channel for learning machine learning.
+Look up today's top tech headline.
+# --- apps and links
+Open YouTube.
+Open my Downloads folder.
+Open Notepad.
+Open the Kaggle website.
+Open this folder in File Explorer.
+Open GitHub for me.
+Open calculator.
+Play some lofi music on YouTube.
+# --- memory
+Remember that my exam is on Monday.
+Remember I prefer Python over Java.
+Remember that my GitHub username is shashank-dev.
+Note that I'm working on a project called MineGuard.
+Remember my hackathon is on the 20th.
+What do you remember about me?
+Forget memory number 1.
+Remember that I sleep around 1 am, so don't schedule things early.
+# --- multi-step
+Find the Python files here, then tell me which one is the longest.
+Search the web for the newest Ollama version and check which version I have installed.
+Read README.md, then make a short summary file called SUMMARY.md.
+Check my Python version, then tell me if it's good for PyTorch.
+List this folder and open the README.
+Search for a simple pomodoro timer in Python and save one as pomodoro.py.
+Find which file defines system_prompt, then explain what it puts in the prompt.
+Look up what Smart App Control is and tell me if it's turned on here.
+# --- no tools
+Who are you?
+Hi JARVIS!
+Hey bro, what's up?
+Good morning.
+Good night, JARVIS.
+Thanks bro.
+What can you do?
+Are you an AGI?
+Who made you?
+Tell me a joke.
+How are you?
+What's 17 times 23?
+Explain recursion in two lines.
+What's the difference between a list and a tuple in Python?
+Give me a quick motivation line, I'm tired.
+What is an API, simply?
+Should I learn DSA or web dev first?
+Explain Big O notation like I'm 10.
+What's a good name for my AI startup?
+Write a haiku about coding at night.
+What's the capital of Japan?
+Translate "how are you" to Hindi.
+Summarize what JARVIS from Iron Man is.
+I'm bored, suggest something productive.
+What's 2 to the power 10?
+Explain what a GPU does.
+Okay.
+Cool, got it.
+You're awesome.
+Can you speak like Iron Man's JARVIS for a bit?
+What's the meaning of LLM?
+Give me three tips for my exam.
+What's your name?
+Do you remember things?
+Explain what Git is in one paragraph.
+Is Python slow?
+What is machine learning?
+Tell me something interesting about space.
+How do I stay focused while studying?
